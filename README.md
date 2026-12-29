@@ -2,7 +2,7 @@
 
 ## Project Description
 
-This project explores passenger characteristics associated with survival aboard the Titanic using Python. A Jupyter notebook includes data cleaning functions, exploratory analysis, four labeled visualizations, and a summary of findings and limitations. The dataset is the Kaggle Titanic — Machine Learning from Disaster training dataset (`train.csv`): https://www.kaggle.com/competitions/titanic/data
+This project explores passenger characteristics associated with survival aboard the Titanic using Python. The Jupyter notebook includes data cleaning functions, exploratory analysis, four labeled visualizations, and a summary of findings and limitations. The dataset is the Kaggle Titanic - Machine Learning from Disaster training dataset (`train.csv`): https://www.kaggle.com/competitions/titanic/data
 
 ## How to Run the Project
 
