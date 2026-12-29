@@ -36,3 +36,6 @@ With the project environment activated, record installed package versions using:
 ```bash
 pip freeze > requirements.txt
 ```
+## GitHub Repository
+
+https://github.com/rghein/ai-programming-foundations-project
